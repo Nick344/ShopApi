@@ -1,0 +1,11 @@
+bin/
+obj/
+
+.idea/
+.vscode/
+
+*.db
+
+*.user
+*.swp
+*.suo
